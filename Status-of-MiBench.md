@@ -14,7 +14,7 @@ MiBench is part of the [LLVM test suite](https://github.com/llvm/llvm-test-suite
 | network-patricia     |          |           |           |           |
 | office-ispell        | error    |           |           |           |
 | office-stringsearch  | error    |           |           |           |
-| security-blowfish    | compiles |           |           |           |
+| security-blowfish    | ok       |           |           |           |
 | security-rijndael    | error    |           |           |           |
 | security-sha         | ok       | bus error | bus error | bus error |
 | telecomm-CRC32       | ok       | ok        | ok        | ok        |
